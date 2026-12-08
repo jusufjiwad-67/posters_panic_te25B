@@ -1,6 +1,6 @@
 @font-face {
     font-family: Larky;
-    src: url(/posters_panic_te25B/misc/super-larky-font/SuperLarky-nALLR.ttf);
+    src: url(../misc/super-larky-font/SuperLarky-nALLR.ttf);
 }
 
 
@@ -118,49 +118,49 @@ p{
 #img1{
     grid-area: img1;
     margin: 10px;
-    background-image: url(/posters_panic_te25B/img/img1.jpg);
+    background-image: url(../img/img1.jpg);
 }
 #img2{
     grid-area: img2;
     margin: 10px;
-    background-image: url(/posters_panic_te25B/img/img2.avif);
+    background-image: url(../img/img2.avif);
 }
 #img3{
     grid-area: img3;
     margin: 10px;
-    background-image: url(/posters_panic_te25B/img/poster3.png);
+    background-image: url(../img/poster3.jpg);
 }
 #img4{
     grid-area: img4;
     margin: 10px;
-    background-image: url(/posters_panic_te25B/img/poster_4.avif);
+    background-image: url(../img/poster_4.avif);
 }
 #img5{
     grid-area: img5;
     margin: 10px;
-    background-image: url(/posters_panic_te25B/img/poster_5.webp);
+    background-image: url(../img/poster_5.webp);
 }
 #img6{
     grid-area: img6;
     margin: 10px;
-    background-image: url(/posters_panic_te25B/img/poster_6.jpg);
+    background-image: url(../img/poster_6.jpg);
 }
 #img7{
     grid-area: img7;
     margin: 10px;
-    background-image: url(/posters_panic_te25B/img/poster_7.avif);
+    background-image: url(../img/poster_7.avif);
 }
 #img8{
     grid-area: img8;
     margin: 10px;
-    background-image: url(/posters_panic_te25B/img/poster_8.webp);
+    background-image: url(../img/poster_8.jpg);
 }
 
 
 
 #flexsectionscrollbar{
     grid-area: as3;
-    background: url(/posters_panic_te25B/img/patternfunny.avif);
+    background: url(../img/patternfunny.avif);
     margin: 5px;
     border-radius: 3px;
 }

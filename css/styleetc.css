@@ -1,0 +1,187 @@
+@font-face {
+    font-family: Larky;
+    src: url(../misc/super-larky-font/SuperLarky-nALLR.ttf);
+}
+
+@font-face {
+    font-family: fun;
+    src: url(../misc/Lacquer/Lacquer-Regular.ttf);
+}
+
+body{
+    margin: 0;
+}
+
+#mainpage{
+    display: grid;
+    height: 200vh;
+    width: 100%;
+    grid-template-areas: 
+    'hd hd hd'
+    'as1 sc as2';
+    grid-template-rows: 12.5vh 187.5vh;
+    grid-template-columns: 10% 80% 10%;
+    margin: 0;
+}
+
+#mainpage2{
+    display: grid;
+    height: 150vh;
+    width: 100%;
+    grid-template-areas: 
+    'hd hd hd'
+    'as1 sc as2'
+    'ft ft ft';
+    grid-template-rows: 12.5vh 100vh 37.5vh;
+    grid-template-columns: 10% 80% 10%;
+    margin: 0;
+}
+
+#mainpageheader{
+    background-color: rgba(244, 190, 50, 1);
+    grid-area: hd;
+    display: flex;
+    justify-content: space-between;
+    text-align: center;
+    align-items: center;
+    box-shadow: 1px 1px 20px gray;
+}
+
+#mainpagesection{
+    grid-area: sc;
+    display: grid;
+    grid-template-areas: 
+    'section'
+    'graphics'
+    'article';
+    grid-template-rows: 1fr 1fr 1.25fr;
+    margin: 10px;
+}
+
+#logo{
+    width: 10%;
+    padding: 20px;
+
+}
+
+#menubutton{
+    width: 50%;
+    margin-left: 15px;
+}
+
+#mainpageaside1{
+    grid-area: as1;
+    background-color: rgb(244, 52, 203);
+    z-index: -1;
+}
+
+#mainpageaside2{
+    grid-area: as2;
+    background-color: rgb(244, 52, 203);
+    z-index: -1;
+}
+
+h1{
+    width: 100%;
+    font-size: 4rem;
+    font-family: Larky;
+    color: rgb(255, 251, 235);
+    text-shadow: -2px -2px 0 #ef09c1, 2px -2px 0 #cf1cab, -2px 2px 0 #7a366d, 2px 2px 0 #552f4e;
+}
+
+#articleindex{
+    grid-area: article;
+    background-color: rgb(255, 255, 255);
+    margin: 10px;
+    box-shadow: 0px 0px 10px rgba(0, 0, 0, 0.349);
+    font-family: cursive;
+    border-radius: 5px;
+    display: grid;
+    grid-template-areas: 
+    'title title'
+    'paragraph paragraph'
+    'divider divider'
+    'sidetext sideimg';
+    grid-template-rows: 0.5fr 1fr 0.1fr 2fr;
+    grid-template-columns: 1fr 1fr
+}
+
+#articleindex2{
+    grid-area: sc;
+    background-color: rgb(255, 255, 255);
+    margin: 10px;
+    box-shadow: 0px 0px 10px rgba(0, 0, 0, 0.349);
+    font-family: cursive;
+    border-radius: 5px;
+    display: grid;
+    grid-template-areas:
+        'title title'
+        'sidetext1 sideimg1'
+        'divider1 divider1'
+        'sidetext2 sideimg2'
+        'divider2 divider2'
+        'sidetext3 sideimg3';
+    grid-template-rows: 0.5fr 2fr 0.1fr 2fr 0.1fr 2fr;
+    grid-template-columns: 2fr 1fr;
+}
+
+p{
+    margin-left: 70px;
+    margin-right: 70px;
+    margin-bottom: 60px;
+    text-align: left;
+    font-size: 1.2rem;
+    grid-area: paragraph;
+    font-family: cursive;
+}
+
+#mainpageflexsection{
+    display: block;
+    grid-area: section;
+    background-image: url(../img/pictureaside_1.png);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: contain;
+    z-index: -1;
+}
+
+#mainpageflexsection div:hover{
+    transform: scale(1.05);
+    transition: all 0.1s ease;
+}
+
+#sidetext{
+grid-area: sidetext;
+margin-left: 6rem;
+margin-right: -6rem;
+margin-top: 4rem;
+}
+
+h2{
+    text-align: center;
+    grid-area: title;
+    font-size: 300%;
+    font-family: fun;
+}
+
+#sideimg{
+    background-image: url(../img/graphicreal.png);
+    grid-area: sideimg;
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: contain;
+}
+
+#coolline{
+    background-image: url(../img/dividergraphic1.png);
+    background-repeat: no-repeat;
+    background-size: 50%;
+    background-position: center;
+    grid-area: divider;
+}
+
+footer{
+    grid-area: ft;
+    background-color:  rgb(244, 52, 203);
+    z-index: -2;
+}
