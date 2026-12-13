@@ -6,17 +6,18 @@
     <title>Posters</title>
     <link rel="stylesheet" href="../css/styleindex.css">
 </head>
+    <script src="../js/sidenav.js"></script>
 <body>
     <div id="mainpage">
         <header id="mainpageheader">
 
             <nav class="navbutton">
-                <img src="../img/menubutton.png" alt="" id="menubutton">
+                <img src="../img/navbutton.png" alt="" id="menubutton" onclick="opennav()">
             </nav>
             <h1>
             Poster Panic!
             </h1>
-            <img src="../img/paperairplane.png" alt="pappersflygplanslogga" id="logo">
+            <img src="../img/logo.png" alt="logga" id="logo">
 
         </header>
 
@@ -62,6 +63,13 @@
         </aside>
 
     </div>
+    <div id="mySidenav" class="sidenav">
+        <a href="javascript:void(0)" class="closebutton" onclick="closenav()">&times;</a>
+        <a href= "../html/frontpage.html">Frontpage</a>
+        <a href="../html/itempage.html">Posters</a>
+        <a href="../html/aboutus.html">About Us</a>
+    </div>
+
 
 </body>
 </html>

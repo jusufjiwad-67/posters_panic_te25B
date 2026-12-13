@@ -26,19 +26,19 @@ body{
 
 #mainpage2{
     display: grid;
-    height: 150vh;
+    height: 200vh;
     width: 100%;
     grid-template-areas: 
         'hd hd hd'
         'as1 sc as2'
         'ft ft ft';
-    grid-template-rows: 12.5vh 100vh 37.5vh;
+    grid-template-rows: 12.5vh 150vh 37.5vh;
     grid-template-columns: 10% 80% 10%;
     margin: 0;
 }
 
 #mainpageheader{
-    background-color: rgba(244, 190, 50, 1);
+    background-color:   rgba(244, 190, 50, 1);
     grid-area: hd;
     display: flex;
     justify-content: space-between;
@@ -65,7 +65,8 @@ body{
 }
 
 #menubutton{
-    width: 50%;
+    width: 120px;
+    margin-left: 50px;
 }
 
 #mainpageaside1{
@@ -121,7 +122,7 @@ h1{
             'sidetext2 sideimg2'
             'divider3 divider3'
             'sidetext3 sideimg3';
-    grid-template-rows: 0.4fr 0.3fr 1fr 0.3fr 1fr 0.3fr 2fr;
+    grid-template-rows: 0.4fr 0.3fr 1fr 0.3fr 1fr 0.3fr 1fr;
     grid-template-columns: 1fr 1fr;
 }
 
@@ -172,7 +173,7 @@ h2{
     background-size: contain;
 }
 
-#coolline, #coolline1, #cooline2{
+#coolline, #coolline1, #coolline2{
     background-image: url(../img/dividergraphic1.png);
     background-repeat: no-repeat;
     background-size: 50%;
@@ -187,6 +188,13 @@ h2{
 }
 #coolline2{
     grid-area: divider3;
+}
+
+#divider{
+    grid-area: divider;
+    background: url(/posters_panic_te25B/img/dividergraphic1.png);
+    background-position: center;
+    background-repeat: no-repeat;
 }
 
 footer{
@@ -204,6 +212,14 @@ footer{
 }
 #sideimg1{  
     grid-area: sideimg1; 
+    display: block;
+    background: url(../img/gobo.webp);
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-position: center;
+    border-radius: 1500px;
+    border: #cf1cab solid 5px;
+    margin: 0 200px 0 200px;
 }
 
 #sidetext2{ 
@@ -211,6 +227,15 @@ footer{
 }
 #sideimg2{  
     grid-area: sideimg2; 
+    display: block;
+    background: url(../img/jonkler.jpg);
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    border-radius: 1500px;
+    border: #cf1cab solid 5px;
+    margin: 0 200px 0 200px;
+
 }
 
 #sidetext3{ 
@@ -218,4 +243,53 @@ footer{
 }
 #sideimg3{  
     grid-area: sideimg3; 
+    display: block;
+    background: url(../img/quandaledingle.jpg);
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    border-radius: 1500px;
+    border: #cf1cab solid 5px;
+    margin: 0 200px 0 200px;
+    margin-bottom: 10px;
+    margin-top: -10px;
+    /* lite skum lösning till att bilden inte skulle nudda sidans botten med aja det funkar så allt är fint :)*/
 }
+
+.sidenav{
+    font-family: fun;
+    height: 100%;
+    width: 0;
+    position: fixed;
+    z-index: 1;
+    top: 0;
+    left: 0;
+    background-color: #cf1cab;
+    overflow-x: hidden;
+    padding-top: 60px;
+    transition: 0.5s;
+    text-wrap: nowrap;
+}
+.sidenav a{
+    padding: 8px 8px 8px 32px;
+    text-decoration: none;
+    font-size: 25px;
+    color: white;
+    display: block;
+    transition: 0.3s;
+}
+
+.sidenav a:hover{
+    transform:scale(1.05);
+    transition: all 0.1s ease;
+    color: bisque;
+}
+
+.sidenav .closebutton{
+    position: absolute;
+    top: 0;
+    right: 25px;
+    font-size: 36px;
+    margin-left: 50px;
+}
+

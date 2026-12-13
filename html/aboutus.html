@@ -6,17 +6,15 @@
     <title>Om oss</title>
     <link rel="stylesheet" href="../css/styleetc.css">
 </head>
+    <script src="../js/sidenav.js"></script>
 <body>
     <div id="mainpage2">
         <header id="mainpageheader">
-
-            <nav class="navbutton">
-                <img src="../img/menubutton.png" alt="" id="menubutton">
-            </nav>
+            <img src="../img/navbutton.png" alt="" id="menubutton" onclick="opennav()">
             <h1>
             Poster Panic!
             </h1>
-            <img src="../img/paperairplane.png" alt="pappersflygplanslogga" id="logo">
+            <img src="../img/logo.png" alt="logga" id="logo">
 
         </header>
 
@@ -29,31 +27,37 @@
             </div>
 
             <p id="sidetext1">
-                dam dam duri duri dam
+                <strong>Gobo, Head of Welcome & Brand Mascot</strong>
+                <br>
+                Gobo är vår varma och inkluderande maskot. Hans lågformade profil och milda leende gör honom till det naturliga förstahandsvalet för att möta nya besökare. Han kombinerar en positiv attityd med en stark visuell identitet och är en trygg hand i alla sammanhang. Gobo bidrar med energi, värme och en gnutta gnistor till teamet. Han har dessutom aldrig tagit en sjukdag, eftersom han hellre brinner för sitt jobb.
             </p>
-            <div id="sideimg1">
+            <div id="sideimg1" alt="Gobo">
             </div>
 
             <div id="coolline1">
             </div>
 
             <p id="sidetext2">
-                 dam dam duri duri dam
+                <strong>Jonkler, Chief Intensity Officer</strong>
+                <br>
+                Jonkler ansvarar för sidans dramatiska höjdpunkter. Med ett outtröttligt leende, en blick som aldrig blinkar och en förkärlek för brinnande bakgrunder säkerställer han att varje poster har den rätta känslan av kaos. Han är ofta först på plats när ett motiv behöver mer känsla. Kollegorna beskriver honom som oförutsägbar men alltid engagerad. Tips: boka inte möten med honom nära eldfarliga material.
             </p>
-            <div id="sideimg2">
+            <div id="sideimg2" alt="Jonkler">
             </div>
 
             <div id="coolline2">
             </div>
 
             <p id="sidetext3">
-                 dam dam duri duri dam
+                 <strong>Quandale Dingle, Senior Poster Inspector</strong>
+                 <br>
+                 Quandale har en unik blick för detaljer och en profil som sticker ut. Han granskar varje poster med en skarp, fokuserad uppmärksamhet och lämnar inget åt slumpen. Med sin särpräglade närvaro tillför han teamet både tyngd och trovärdighet. Quandale är känd för sin förmåga att upptäcka poänger som andra missar, och han står alltid i framkant när det gäller att nosa upp nästa stora trend.
             </p>
-            <div id="sideimg3">
+            <div id="sideimg3" alt="Quandale">
             </div>
         </article>
 
-        <aside id="mainpageaside1">
+        <aside id="mainpageaside1" >
             <div id="imageextra1">
             </div>
         </aside>
@@ -68,6 +72,13 @@
             </section>
         </footer>
 
+    </div>
+    <!--använder w3schools sida om sidebar nav för att skapa denna delen och css + js kopplat till denna div bl.a (överkurstillägg så borde vara ok?)-->
+    <div id="mySidenav" class="sidenav">
+        <a href="javascript:void(0)" class="closebutton" onclick="closenav()">&times;</a>
+        <a href= "../html/frontpage.html">Frontpage</a>
+        <a href="../html/itempage.html">Posters</a>
+        <a href="../html/aboutus.html">About Us</a>
     </div>
 
 </body>

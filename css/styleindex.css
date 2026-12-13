@@ -3,6 +3,10 @@
     src: url(../misc/super-larky-font/SuperLarky-nALLR.ttf);
 }
 
+@font-face {
+    font-family: fun;
+    src: url(../misc/Lacquer/Lacquer-Regular.ttf);
+}
 
 body{
     margin: 0;
@@ -27,7 +31,7 @@ body{
     justify-content: space-between;
     text-align: center;
     align-items: center;
-    box-shadow: 1px 1px 20px gray;
+    box-shadow: 1px 1px 20px rgba(0, 0, 0, 0.31);
 }
 
 #mainpagesection{
@@ -47,8 +51,8 @@ body{
 }
 
 #menubutton{
-    width: 40%;
-    margin-left: 10px;
+    width: 120px;
+    margin-left: 50px;
 }
 
 #mainpageaside1{
@@ -169,3 +173,43 @@ p{
     transform: scale(1.05);
     transition: all 0.1s ease;
 }
+
+
+
+.sidenav{
+    font-family: fun;
+    height: 100%;
+    width: 0;
+    position: fixed;
+    z-index: 1;
+    top: 0;
+    left: 0;
+    background-color: #cf1cab;
+    overflow-x: hidden;
+    padding-top: 60px;
+    transition: 0.5s;
+    text-wrap: nowrap;
+}
+.sidenav a{
+    padding: 8px 8px 8px 32px;
+    text-decoration: none;
+    font-size: 25px;
+    color: white;
+    display: block;
+    transition: 0.3s;
+}
+
+.sidenav a:hover{
+    transform:scale(1.05);
+    transition: all 0.1s ease;
+    color: bisque;
+}
+
+.sidenav .closebutton{
+    position: absolute;
+    top: 0;
+    right: 25px;
+    font-size: 36px;
+    margin-left: 50px;
+}
+
