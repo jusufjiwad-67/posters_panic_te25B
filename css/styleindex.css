@@ -12,14 +12,22 @@ body{
     margin: 0;
 }
 
+h2{
+    text-align: center;
+    grid-area: title;
+    font-size: 300%;
+    font-family: fun;
+}
+
 #mainpage{
     display: grid;
-    height: 100vh;
+    height: 137.5vh;
     width: 100%;
     grid-template-areas: 
-    'hd hd hd'
-    'as1 sc as2';
-    grid-template-rows: 12.5vh 87.5vh;
+        'hd hd hd'
+        'as1 sc as2'
+        'ft ft ft';
+    grid-template-rows: 12.5vh 87.5vh 37.5vh;
     grid-template-columns: 10% 80% 10%;
     margin: 0;
 }
@@ -53,6 +61,11 @@ body{
 #menubutton{
     width: 120px;
     margin-left: 50px;
+    transition: all 0.1s ease;
+}
+
+#menubutton:hover{
+    transform: scale(1.10);
 }
 
 #mainpageaside1{
@@ -213,3 +226,42 @@ p{
     margin-left: 50px;
 }
 
+footer{
+    grid-area: ft;
+    background: linear-gradient(to bottom, rgb(244, 52, 203) 40%, rgb(213, 10, 169) 80%);
+}
+
+footer{
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    color: white;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+footer section{
+    margin: 30px;
+}
+
+#descr{
+    text-align: center;
+}
+
+.footertext{
+    font-family:'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    text-align: center;
+    margin: 0;
+}
+
+#socialmedia{
+    display: flex;
+    justify-content: left;
+    align-items: center;
+    flex-wrap: nowrap;
+}
+
+#socialmedia img{
+    width: 50px;
+    margin: 5px;
+    margin-top: 200px;
+}

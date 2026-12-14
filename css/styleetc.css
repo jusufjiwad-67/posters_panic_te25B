@@ -14,12 +14,13 @@ body{
 
 #mainpage{
     display: grid;
-    height: 200vh;
+    height: 237.5vh;
     width: 100%;
     grid-template-areas: 
         'hd hd hd'
-        'as1 sc as2';
-    grid-template-rows: 12.5vh 187.5vh;
+        'as1 sc as2'
+        'ft ft ft';
+    grid-template-rows: 12.5vh 187.5vh 37.5vh;
     grid-template-columns: 10% 80% 10%;
     margin: 0;
 }
@@ -51,8 +52,8 @@ body{
     grid-area: sc;
     display: grid;
     grid-template-areas: 
-        'section'
         'graphics'
+        'section'
         'article';
     grid-template-rows: 1fr 1fr 1.25fr;
     margin: 10px;
@@ -67,6 +68,43 @@ body{
 #menubutton{
     width: 120px;
     margin-left: 50px;
+    transition: all 0.1s ease;
+}
+
+#menubutton:hover{
+    transform: scale(1.10);
+}
+
+#coolgraphic{
+    grid-area: graphics;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+}
+
+#banner{
+    box-shadow: 0 0 7px rgba(0, 0, 0, 0.4);
+    border-radius: 5px;
+}
+
+#posterbutton{
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transition: all 0.3s ease;
+    transform: translate(-50%, -100%);
+    opacity: 75%;
+}
+
+#posterbutton img{
+    display: block;
+    max-width: 100%;
+}
+
+#posterbutton:hover{
+    transform: translate(-50%, -100%) scale(1.1);
+    opacity: 100%;
 }
 
 #mainpageaside1{
@@ -190,6 +228,7 @@ h2{
     grid-area: divider3;
 }
 
+
 #divider{
     grid-area: divider;
     background: url(/posters_panic_te25B/img/dividergraphic1.png);
@@ -293,3 +332,37 @@ footer{
     margin-left: 50px;
 }
 
+footer{
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    color: white;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+footer section{
+    margin: 30px;
+}
+
+#descr{
+    text-align: center;
+}
+
+.footertext{
+    font-family:'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    text-align: center;
+    margin: 0;
+}
+
+#socialmedia{
+    display: flex;
+    justify-content: left;
+    align-items: center;
+    flex-wrap: nowrap;
+}
+
+#socialmedia img{
+    width: 50px;
+    margin: 5px;
+    margin-top: 200px;
+}
