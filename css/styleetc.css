@@ -39,7 +39,7 @@ body{
 }
 
 #mainpageheader{
-    background-color:   rgba(244, 190, 50, 1);
+    background-color:   #e9ce47;
     grid-area: hd;
     display: flex;
     justify-content: space-between;
@@ -76,6 +76,7 @@ body{
 }
 
 #coolgraphic{
+    min-width: 0;
     grid-area: graphics;
     display: flex;
     justify-content: center;
@@ -84,6 +85,8 @@ body{
 }
 
 #banner{
+    max-width: 100%;
+    height: auto;
     box-shadow: 0 0 7px rgba(0, 0, 0, 0.4);
     border-radius: 5px;
 }
@@ -109,13 +112,13 @@ body{
 
 #mainpageaside1{
     grid-area: as1;
-    background-color: rgb(244, 52, 203);
+    background-color: #F434CB;
     z-index: -1;
 }
 
 #mainpageaside2{
     grid-area: as2;
-    background-color: rgb(244, 52, 203);
+    background-color: #F434CB;
     z-index: -1;
 }
 
@@ -124,7 +127,7 @@ h1{
     font-size: 4rem;
     font-family: Larky;
     color: rgb(255, 251, 235);
-    text-shadow: -2px -2px 0 #ef09c1, 2px -2px 0 #cf1cab, -2px 2px 0 #7a366d, 2px 2px 0 #552f4e;
+    text-shadow: -2px -2px 0 #ef09c1, 2px -2px 0 #F434CB, -2px 2px 0 #7a366d, 2px 2px 0 #552f4e;
 }
 
 #articleindex{
@@ -231,7 +234,7 @@ h2{
 
 #divider{
     grid-area: divider;
-    background: url(/posters_panic_te25B/img/dividergraphic1.png);
+    background: url(../img/dividergraphic1.png);
     background-position: center;
     background-repeat: no-repeat;
 }
@@ -293,6 +296,13 @@ footer{
     margin-bottom: 10px;
     margin-top: -10px;
     /* lite skum lösning till att bilden inte skulle nudda sidans botten med aja det funkar så allt är fint :)*/
+}
+
+#sideimg1, #sideimg2, #sideimg3 {
+    width: min(80%, 320px);
+    aspect-ratio: 1 / 1;  
+    margin: auto;      
+    border-radius: 50%;
 }
 
 .sidenav{

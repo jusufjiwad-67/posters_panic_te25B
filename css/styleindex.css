@@ -33,7 +33,7 @@ h2{
 }
 
 #mainpageheader{
-    background-color: rgba(244, 190, 50, 1);
+    background-color: #e9ce47;
     grid-area: hd;
     display: flex;
     justify-content: space-between;
